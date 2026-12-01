@@ -7,25 +7,25 @@ cask "bilge" do
     binary "bilge-linux"
   end
 
-  version "2.2.3"
+  version "2.2.4"
 
   on_macos do
     on_arm do
-      sha256 "fb01609a8c5ad402282dc2e3deebf516562097610d54ea169be412aa88bf5786"
+      sha256 "6e49e39281b053d95ca6aa20cd15a39d8367caa11b5282d0e675448fece2405e"
       url "https://github.com/everydaydevopsio/bilge-pump/releases/download/v#{version}/bilge-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "44faadfc26eea5e6a13d8f46e15ba5eee8df09e92be769314d54197aed1b9117"
+      sha256 "94f5b48dedd4f0566d12405946977ab791c4d92d9ad8c2b85d0761f2a460ac6f"
       url "https://github.com/everydaydevopsio/bilge-pump/releases/download/v#{version}/bilge-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "0e271d3ebfee19449501147459afc2b413906f3297f99905df74492a3442f922"
+      sha256 "a1a21f5cf929bfecdbbc92778fa71d2cdc2cf884f28f85a10380edca47121061"
       url "https://github.com/everydaydevopsio/bilge-pump/releases/download/v#{version}/bilge-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "72c322b5fe7a88abad544e580100bb6821b3cdd5200349a5cdfb703fd466a015"
+      sha256 "adf4c022a64b727d104ee1ccac3966f0731fca920053ae1b7c32c13feca1fb6c"
       url "https://github.com/everydaydevopsio/bilge-pump/releases/download/v#{version}/bilge-#{version}-linux-amd64.tar.gz"
     end
   end
